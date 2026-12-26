@@ -3,7 +3,7 @@
 	"version": "0.0.0",
 	"description": "",
 	"devDependencies": {
-		"firebase-tools": "^12.4.4",
+		"firebase-tools": "^16.0.1",
 		"turbo": "^1.10.7"
 	},
 	"workspaces": [
